@@ -38,6 +38,7 @@ export default function HomeScreen() {
   useEffect(() => {
     checkFirstLaunch();
     startAnimations();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   const checkFirstLaunch = async () => {

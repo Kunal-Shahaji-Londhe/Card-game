@@ -30,8 +30,12 @@ export default function GameScreen() {
     if (!isGameActive) {
       router.replace('/');
     } else {
-      setCurrentQuestion(getCurrentCard());
+      const card = getCurrentCard();
+      if (card) {
+        setCurrentQuestion(card);
+      }
     }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [isGameActive]);
 
   const handleFlip = () => {
